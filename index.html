@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ============================================================
+       EDIT: Page title, description and social preview
+       ============================================================ -->
+  <title>Dogucan Yaman - Computer Vision Researcher</title>
+  <meta name="description" content="Personal academic website of Dogucan Yaman, researcher in artificial intelligence and computer vision.">
+  <meta name="author" content="Dogucan Yaman">
+  <meta property="og:title" content="Dogucan Yaman">
+  <meta property="og:description" content="Researcher in Computer Vision, Generative Models, and Multimodal Learning.">
+  <meta property="og:image" content="assets/img/dogucan_biometric_photo.jpg">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+
+  <!-- Icons: Font Awesome (GitHub, LinkedIn, X, ...) + Academicons (Google Scholar, ORCID, ...) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Apply saved theme before first paint (avoids a flash) -->
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+
+<body>
+
+  <!-- ================= Navigation ================= -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#top">Dogucan Yaman</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <!-- <a href="#news">News</a> -->
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="assets/resume.pdf" target="_blank" rel="noopener">CV</a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container" id="top">
+
+    <!-- ================= Header: photo + name ================= -->
+    <header class="profile">
+      <!-- EDIT: replace assets/img/profile.jpg with your photo (square, ≥ 400×400 px) -->
+      <img class="profile-photo" src="assets/img/dogucan_biometric_photo.jpg" alt="personal_photo"
+           onerror="this.onerror=null;this.src='assets/img/profile-placeholder.svg';">
+
+      <div class="profile-info">
+        <h1 class="profile-name">Dogucan Yaman</h1>
+        <p class="profile-title">Postdoctoral Researcher - Computer Vision, Generative Models, Multimodal Learning</p>
+        <p class="profile-affiliation">
+          <a href="https://isl.iar.kit.edu/english/" target="_blank" rel="noopener">Interactive Systems Labs</a>, Computer Science Department,
+          Karlsruhe Institute of Technology
+        </p>
+        <p class="profile-email">
+          <i class="fa-regular fa-envelope"></i>
+          <!-- Written as "name [at] domain" to reduce spam scraping -->
+          dogucan.yaman [at] kit [dot] edu
+        </p>
+
+        <!-- ================= Social / academic links =================
+             EDIT: replace each href with your profile URL.
+             Delete any line you don't need. -->
+        <div class="social">
+          <a href="https://scholar.google.com/citations?user=_UZXmrkAAAAJ&hl=en" target="_blank" rel="noopener" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+          <a href="www.linkedin.com/in/yamand" target="_blank" rel="noopener" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="mailto:dogucan.yaman@kit.edu" title="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+
+        <a class="btn btn-primary" href="assets/resume.pdf" target="_blank" rel="noopener">
+          <i class="fa-regular fa-file-lines"></i> Download full CV
+        </a>
+      </div>
+    </header>
+
+    <!-- ================= About ================= -->
+    <section id="about" class="section">
+      <h2 class="section-title">About me</h2>
+      <!-- EDIT: your short bio (2–4 short paragraphs works best) -->
+      <p>
+        I am a researcher in <strong>computer vision</strong>, <strong>generative models</strong>, and <strong>multimodal learning</strong>., I am currently working as a postdoctoral researcher at
+        <a href="https://www.kit.edu/">Karlsruhe Institute of Technology (KIT)</a>. I successfully defended my doctoral thesis at
+        <a href="https://www.kit.edu/">KIT</a> in February 2026.
+      </p>
+      <p>
+        My research focuses on <em>image and video generation</em> and <em>multimodal learning for human-robot interaction</em>.
+      </p>
+
+      <!-- EDIT: research interests (shown as tags) -->
+      <div class="interests">
+        <span class="tag">Computer Vision</span>
+        <span class="tag">Generative Models</span>
+        <span class="tag">Vision-Language Models</span>
+        <span class="tag">Human-Robot Interaction</span>
+        <!--<span class="tag">Deep Learning</span>-->
+        
+      </div>
+    </section>
+
+    <!-- ================= News (optional — delete this section if you don't want it) ================= -->
+    
+    <!--
+    <section id="news" class="section">
+      <h2 class="section-title">News</h2>
+      <ul class="news">
+        <li><span class="news-date">Dec 2026</span><span>One paper accepted to <strong>CVPR 2027</strong>.</span></li>
+        <li><span class="news-date">Oct 2026</span><span>Invited talk at <a href="#">Workshop Name</a>.</span></li>
+        <li><span class="news-date">Jul 2026</span><span>Joined <a href="#">Lab Name</a> as a postdoctoral researcher.</span></li>
+        <li><span class="news-date">May 2026</span><span>Successfully defended my Ph.D. thesis!</span></li>
+      </ul>
+    </section>
+  -->
+
+    <!-- ================= Publications ================= -->
+    <section id="publications" class="section">
+      <div class="section-head">
+        <h2 class="section-title">Publications</h2>
+        <div class="pub-filter" role="tablist">
+          <button class="active" data-filter="selected">Selected</button>
+          <button data-filter="all">All</button>
+        </div>
+      </div>
+      <p class="section-note">
+        For citation counts and the latest updates, see
+        <a href="https://scholar.google.com/citations?user=_UZXmrkAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>.
+      </p>
+
+      <!--
+        HOW TO ADD A PUBLICATION
+        ------------------------
+        Copy one <article class="pub"> ... </article> block and edit it.
+        - data-selected="true"  → shown under "Selected" (and "All")
+        - data-selected="false" → shown only under "All"
+        - Teaser image: put it in assets/img/pubs/ (≈ 16:10 ratio, e.g. 640×400). Remove the
+          <div class="pub-media"> block entirely if you don't want an image.
+        - Wrap your own name in <span class="me">…</span> to highlight it.
+        - Remove any link button you don't have (Code, Project, Video, ...).
+        - The BibTeX box opens when the "BibTeX" button is clicked.
+      -->
+
+      <div class="pub-year">2026</div>
+      <article class="pub" data-selected="true">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2026-yaman2026identity.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">ICASSP</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2511.08613" target="_blank" rel="noopener">Assessing Identity Leakage in Talking Face Generation: Metrics and Evaluation Framework</a></h3>
+          <p class="pub-authors"><span class="me">Dogucan Yaman</span>, Fevziye Irem Eyiokur, Hazım Kemal Ekenel, Alexander Waibel</p>
+          <p class="pub-venue"><em>IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2026</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2511.08613" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@inproceedings{yaman2026identity,
+  title  = {Assessing Identity Leakage in Talking Face Generation: Metrics and Evaluation Framework},
+  author = {Dogucan Yaman and Fevziye Irem Eyiokur and Hazım Kemal Ekenel and Alexander Waibel},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year   = {2026}
+}</pre>
+        </div>
+      </article>
+
+      <article class="pub" data-selected="true">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2026-eyiokur2026depth.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">ICASSP</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2510.08278" target="_blank" rel="noopener">A Multimodal Depth-Aware Method for Embodied Reference Understanding</a></h3>
+          <p class="pub-authors">Fevziye Irem Eyiokur, <span class="me">Dogucan Yaman</span>, Hazım Kemal Ekenel, Alexander Waibel</p>
+          <p class="pub-venue"><em>IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2026</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2510.08278" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@inproceedings{eyiokur2026depth,
+  title  = {A Multimodal Depth-Aware Method for Embodied Reference Understanding},
+  author = {Fevziye Irem Eyiokur and Dogucan Yaman and Hazım Kemal Ekenel and Alexander Waibel},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year   = {2026}
+}</pre>
+        </div>
+      </article>
+
+      <article class="pub" data-selected="true">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2026-eyiokur2026cape.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">WACV</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2507.21888" target="_blank" rel="noopener">CAPE: A CLIP-Aware Pointing Ensemble of Complementary Heatmap Cues for Embodied Reference Understanding</a></h3>
+          <p class="pub-authors">Fevziye Irem Eyiokur, <span class="me">Dogucan Yaman</span>, Hazım Kemal Ekenel, Alexander Waibel</p>
+          <p class="pub-venue"><em>IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)</em>, 2026</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2507.21888" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <a href="https://github.com/yamand16/CAPE" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@inproceedings{eyiokur2026cape,
+  title  = {CAPE: A CLIP-Aware Pointing Ensemble of Complementary Heatmap Cues for Embodied Reference Understanding},
+  author = {Fevziye Irem Eyiokur and Dogucan Yaman and Hazım Kemal Ekenel and Alexander Waibel},
+  booktitle = {IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+  year   = {2026}
+}</pre>
+        </div>
+      </article>
+
+      <div class="pub-year">2025</div>
+      <article class="pub" data-selected="false">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2025-yaman2025shared.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">arXiv</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2511.05432" target="_blank" rel="noopener">Shared Latent Representation for Joint Text-to-Audio-Visual Synthesis</a></h3>
+          <p class="pub-authors"><span class="me">Dogucan Yaman</span>, Seymanur Akti, Fevziye Irem Eyiokur, Alexander Waibel</p>
+          <p class="pub-venue"><em>arXiv preprint arXiv:2511.05432</em>, 2025</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2511.05432" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@article{yaman2025shared,
+  title  = {Shared Latent Representation for Joint Text-to-Audio-Visual Synthesis},
+  author = {Dogucan Yaman and Seymanur Akti and Fevziye Irem Eyiokur and Alexander Waibel},
+  journal = {arXiv preprint arXiv:2511.05432},
+  year   = {2025}
+}</pre>
+        </div>
+      </article>
+
+      <article class="pub" data-selected="true">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2025-yaman2025maskfree.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">arXiv</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2507.20953" target="_blank" rel="noopener">Mask-Free Audio-driven Talking Face Generation for Enhanced Visual Quality and Identity Preservation</a></h3>
+          <p class="pub-authors"><span class="me">Dogucan Yaman</span>, Fevziye Irem Eyiokur, Leonard Bärmann, Hazım Kemal Ekenel, Alexander Waibel</p>
+          <p class="pub-venue"><em>arXiv preprint arXiv:2507.20953</em>, 2025</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2507.20953" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@article{yaman2025maskfree,
+  title  = {Mask-Free Audio-driven Talking Face Generation for Enhanced Visual Quality and Identity Preservation},
+  author = {Dogucan Yaman and Fevziye Irem Eyiokur and Leonard Bärmann and Hazım Kemal Ekenel and Alexander Waibel},
+  journal = {arXiv preprint arXiv:2507.20953},
+  year   = {2025}
+}</pre>
+        </div>
+      </article>
+
+      <div class="pub-year">2024</div>
+      <article class="pub" data-selected="false">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2024-eyiokur2024titanic.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">arXiv</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2410.11434" target="_blank" rel="noopener">Titanic Calling: Low Bandwidth Video Conference from the Titanic Wreck</a></h3>
+          <p class="pub-authors">Fevziye Irem Eyiokur, Christian Huber, …, <span class="me">Dogucan Yaman</span>, et al.</p>
+          <p class="pub-venue"><em>arXiv preprint arXiv:2410.11434</em>, 2024</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2410.11434" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@article{eyiokur2024titanic,
+  title  = {Titanic Calling: Low Bandwidth Video Conference from the Titanic Wreck},
+  author = {Fevziye Irem Eyiokur and Christian Huber and Thai-Binh Nguyen and Tuan-Nam Nguyen and Fabian Retkowski and Enes Yavuz Ugan and Dogucan Yaman and Alexander Waibel},
+  journal = {arXiv preprint arXiv:2410.11434},
+  year   = {2024}
+}</pre>
+        </div>
+      </article>
+
+      <article class="pub" data-selected="true">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2024-yaman2024audio.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">ECCV</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2307.09368" target="_blank" rel="noopener">Audio-driven Talking Face Generation with Stabilized Synchronization Loss</a></h3>
+          <p class="pub-authors"><span class="me">Dogucan Yaman</span>, Fevziye Irem Eyiokur, Leonard Bärmann, Hazım Kemal Ekenel, Alexander Waibel</p>
+          <p class="pub-venue"><em>European Conference on Computer Vision (ECCV)</em>, 2024</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2307.09368" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <a href="https://yamand16.github.io/TalkingFaceGeneration/" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i> Project</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@inproceedings{yaman2024audio,
+  title  = {Audio-driven Talking Face Generation with Stabilized Synchronization Loss},
+  author = {Dogucan Yaman and Fevziye Irem Eyiokur and Leonard Bärmann and Hazım Kemal Ekenel and Alexander Waibel},
+  booktitle = {European Conference on Computer Vision (ECCV)},
+  year   = {2024}
+}</pre>
+        </div>
+      </article>
+
+      <article class="pub" data-selected="true">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2024-yaman2024avsr.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">CVPRW</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2405.04327" target="_blank" rel="noopener">Audio-Visual Speech Representation Expert for Enhanced Talking Face Video Generation and Evaluation</a></h3>
+          <p class="pub-authors"><span class="me">Dogucan Yaman</span>, Fevziye Irem Eyiokur, Leonard Bärmann, Seymanur Akti, Hazım Kemal Ekenel, Alexander Waibel</p>
+          <p class="pub-venue"><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)</em>, 2024</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2405.04327" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <a href="https://yamand16.github.io/AVTFG/" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i> Project</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@inproceedings{yaman2024avsr,
+  title  = {Audio-Visual Speech Representation Expert for Enhanced Talking Face Video Generation and Evaluation},
+  author = {Dogucan Yaman and Fevziye Irem Eyiokur and Leonard Bärmann and Seymanur Akti and Hazım Kemal Ekenel and Alexander Waibel},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)},
+  year   = {2024}
+}</pre>
+        </div>
+      </article>
+
+      <div class="pub-year">2023</div>
+      <article class="pub" data-selected="true">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2023-waibel2023facedubbing.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">ICASSPW</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2206.04523" target="_blank" rel="noopener">Face-Dubbing++: Lip-Synchronous, Voice Preserving Translation of Videos</a></h3>
+          <p class="pub-authors">Alexander Waibel, Moritz Behr, <span class="me">Dogucan Yaman</span>, et al.</p>
+          <p class="pub-venue"><em>IEEE International Conference on Acoustics, Speech and Signal Processing Workshops (ICASSPW)</em>, 2023</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2206.04523" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@inproceedings{waibel2023facedubbing,
+  title  = {Face-Dubbing++: Lip-Synchronous, Voice Preserving Translation of Videos},
+  author = {Alexander Waibel and Moritz Behr and Dogucan Yaman and Fevziye Irem Eyiokur and Tuan-Nam Nguyen and Carlos Mullov and Mehmet Arif Demirtas and Alperen Kantarcı and Stefan Constantin and Hazım Kemal Ekenel},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing Workshops (ICASSPW)},
+  year   = {2023}
+}</pre>
+        </div>
+      </article>
+
+      <article class="pub" data-selected="false">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2023-constantin2023error.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">ICCVW</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://isl.iar.kit.edu/downloads/Constantin_Multimodal_Error_Correction_with_Natural_Language_and_Pointing_Gestures_ICCVW_2023_paper.pdf" target="_blank" rel="noopener">Multimodal Error Correction with Natural Language and Pointing Gestures</a></h3>
+          <p class="pub-authors">Stefan Constantin, Fevziye Irem Eyiokur, <span class="me">Dogucan Yaman</span>, Leonard Bärmann, Alexander Waibel</p>
+          <p class="pub-venue"><em>IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)</em>, 2023</p>
+          <div class="pub-links">
+            <a href="https://isl.iar.kit.edu/downloads/Constantin_Multimodal_Error_Correction_with_Natural_Language_and_Pointing_Gestures_ICCVW_2023_paper.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@inproceedings{constantin2023error,
+  title  = {Multimodal Error Correction with Natural Language and Pointing Gestures},
+  author = {Stefan Constantin and Fevziye Irem Eyiokur and Dogucan Yaman and Leonard Bärmann and Alexander Waibel},
+  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)},
+  year   = {2023}
+}</pre>
+        </div>
+      </article>
+
+      <div class="pub-year">2022</div>
+      <article class="pub" data-selected="false">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2022-constantin2022interactive.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">ECCVW</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://doi.org/10.1007/978-3-031-25075-0_43" target="_blank" rel="noopener">Interactive Multimodal Robot Dialog Using Pointing Gesture Recognition</a></h3>
+          <p class="pub-authors">Stefan Constantin, Fevziye Irem Eyiokur, <span class="me">Dogucan Yaman</span>, Leonard Bärmann, Alexander Waibel</p>
+          <p class="pub-venue"><em>European Conference on Computer Vision Workshops (ECCVW)</em>, 2022</p>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1007/978-3-031-25075-0_43" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <a href="https://github.com/msc42/dialog-using-pointing-gestures" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@inproceedings{constantin2022interactive,
+  title  = {Interactive Multimodal Robot Dialog Using Pointing Gesture Recognition},
+  author = {Stefan Constantin and Fevziye Irem Eyiokur and Dogucan Yaman and Leonard Bärmann and Alexander Waibel},
+  booktitle = {European Conference on Computer Vision Workshops (ECCVW)},
+  year   = {2022}
+}</pre>
+        </div>
+      </article>
+
+      <article class="pub" data-selected="true">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2022-yaman2022multimodal.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">MTAP</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://doi.org/10.1007/s11042-021-10630-8" target="_blank" rel="noopener">Multimodal Soft Biometrics: Combining Ear and Face Biometrics for Age and Gender Classification</a></h3>
+          <p class="pub-authors"><span class="me">Dogucan Yaman</span>, Fevziye Irem Eyiokur, Hazım Kemal Ekenel</p>
+          <p class="pub-venue"><em>Multimedia Tools and Applications, 81(16), 22695–22713</em>, 2022</p>
+          <div class="pub-links">
+            <a href="https://doi.org/10.1007/s11042-021-10630-8" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@article{yaman2022multimodal,
+  title  = {Multimodal Soft Biometrics: Combining Ear and Face Biometrics for Age and Gender Classification},
+  author = {Dogucan Yaman and Fevziye Irem Eyiokur and Hazım Kemal Ekenel},
+  journal = {Multimedia Tools and Applications},
+  year   = {2022}
+}</pre>
+        </div>
+      </article>
+
+      <article class="pub" data-selected="false">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2022-eyiokur2022exposure.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">CVPRW</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2204.10648" target="_blank" rel="noopener">Exposure Correction Model to Enhance Image Quality</a></h3>
+          <p class="pub-authors">Fevziye Irem Eyiokur, <span class="me">Dogucan Yaman</span>, Hazım Kemal Ekenel, Alexander Waibel</p>
+          <p class="pub-venue"><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)</em>, 2022</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2204.10648" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <a href="https://github.com/yamand16/ExposureCorrection" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@inproceedings{eyiokur2022exposure,
+  title  = {Exposure Correction Model to Enhance Image Quality},
+  author = {Fevziye Irem Eyiokur and Dogucan Yaman and Hazım Kemal Ekenel and Alexander Waibel},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)},
+  year   = {2022}
+}</pre>
+        </div>
+      </article>
+
+      <article class="pub" data-selected="false">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2022-yaman2022alpha.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">CVPRW</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2106.03210" target="_blank" rel="noopener">Alpha Matte Generation from Single Input for Portrait Matting</a></h3>
+          <p class="pub-authors"><span class="me">Dogucan Yaman</span>, Hazım Kemal Ekenel, Alexander Waibel</p>
+          <p class="pub-venue"><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)</em>, 2022</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2106.03210" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@inproceedings{yaman2022alpha,
+  title  = {Alpha Matte Generation from Single Input for Portrait Matting},
+  author = {Dogucan Yaman and Hazım Kemal Ekenel and Alexander Waibel},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)},
+  year   = {2022}
+}</pre>
+        </div>
+      </article>
+
+      <div class="pub-year">2021</div>
+      <article class="pub" data-selected="false">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2021-schulze2021cagan.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">GCPR</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2104.12663" target="_blank" rel="noopener">CAGAN: Text-To-Image Generation with Combined Attention Generative Adversarial Networks</a></h3>
+          <p class="pub-authors">Henning Schulze, <span class="me">Dogucan Yaman</span>, Alexander Waibel</p>
+          <p class="pub-venue"><em>DAGM German Conference on Pattern Recognition (GCPR)</em>, 2021</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2104.12663" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@inproceedings{schulze2021cagan,
+  title  = {CAGAN: Text-To-Image Generation with Combined Attention Generative Adversarial Networks},
+  author = {Henning Schulze and Dogucan Yaman and Alexander Waibel},
+  booktitle = {DAGM German Conference on Pattern Recognition (GCPR)},
+  year   = {2021}
+}</pre>
+        </div>
+      </article>
+
+      <div class="pub-year">2020</div>
+      <article class="pub" data-selected="false">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2020-yaman2020ear2face.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">arXiv</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2006.01943" target="_blank" rel="noopener">Ear2Face: Deep Biometric Modality Mapping</a></h3>
+          <p class="pub-authors"><span class="me">Dogucan Yaman</span>, Fevziye Irem Eyiokur, Hazım Kemal Ekenel</p>
+          <p class="pub-venue"><em>arXiv preprint arXiv:2006.01943</em>, 2020</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2006.01943" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@article{yaman2020ear2face,
+  title  = {Ear2Face: Deep Biometric Modality Mapping},
+  author = {Dogucan Yaman and Fevziye Irem Eyiokur and Hazım Kemal Ekenel},
+  journal = {arXiv preprint arXiv:2006.01943},
+  year   = {2020}
+}</pre>
+        </div>
+      </article>
+
+      <div class="pub-year">2019</div>
+      <article class="pub" data-selected="false">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2019-emersic2019uerc.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">ICB</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/1903.04143" target="_blank" rel="noopener">The Unconstrained Ear Recognition Challenge 2019</a></h3>
+          <p class="pub-authors">Žiga Emeršič, Aruna Kumar S. V., …, <span class="me">Dogucan Yaman</span>, et al.</p>
+          <p class="pub-venue"><em>International Conference on Biometrics (ICB)</em>, 2019</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/1903.04143" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@inproceedings{emersic2019uerc,
+  title  = {The Unconstrained Ear Recognition Challenge 2019},
+  author = {Žiga Emeršič and Aruna Kumar S. V. and B. S. Harish and Weronika Gutfeter and Jalil Nourmohammadi Khiarak and Andrzej Pacut and Earnest Hansley and Mauricio Pamplona Segundo and Sudeep Sarkar and Hyeonjung Park and Gi Pyo Nam and Ig-Jae Kim and Sagar G. Sangodkar and Ümit Kaçar and Murvet Kirci and Li Yuan and Jishou Yuan and Haonan Zhao and Fei Lu and Junying Mao and Xiaoshuang Zhang and Dogucan Yaman and Fevziye Irem Eyiokur and Kadir Bulut Özler and Hazım Kemal Ekenel and Debbrota Paul Chowdhury and Sambit Bakshi and Pankaj K. Sa and Banshidhar Majhi and Peter Peer and Vitomir Štruc},
+  booktitle = {International Conference on Biometrics (ICB)},
+  year   = {2019}
+}</pre>
+        </div>
+      </article>
+
+      <article class="pub" data-selected="false">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2019-yaman2019multimodal.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">CVPRW</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/1907.10081" target="_blank" rel="noopener">Multimodal Age and Gender Classification Using Ear and Profile Face Images</a></h3>
+          <p class="pub-authors"><span class="me">Dogucan Yaman</span>, Fevziye Irem Eyiokur, Hazım Kemal Ekenel</p>
+          <p class="pub-venue"><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)</em>, 2019</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/1907.10081" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <a href="https://github.com/yamand16/multipie_extended_ear_dataset" target="_blank" rel="noopener"><i class="fa-solid fa-database"></i> Dataset</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@inproceedings{yaman2019multimodal,
+  title  = {Multimodal Age and Gender Classification Using Ear and Profile Face Images},
+  author = {Dogucan Yaman and Fevziye Irem Eyiokur and Hazım Kemal Ekenel},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)},
+  year   = {2019}
+}</pre>
+        </div>
+      </article>
+
+      <div class="pub-year">2018</div>
+      <article class="pub" data-selected="false">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2018-yaman2018age.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">IWBF</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/1806.05742" target="_blank" rel="noopener">Age and Gender Classification from Ear Images</a></h3>
+          <p class="pub-authors"><span class="me">Dogucan Yaman</span>, Fevziye Irem Eyiokur, Nurdan Sezgin, Hazım Kemal Ekenel</p>
+          <p class="pub-venue"><em>International Workshop on Biometrics and Forensics (IWBF)</em>, 2018</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/1806.05742" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@inproceedings{yaman2018age,
+  title  = {Age and Gender Classification from Ear Images},
+  author = {Dogucan Yaman and Fevziye Irem Eyiokur and Nurdan Sezgin and Hazım Kemal Ekenel},
+  booktitle = {International Workshop on Biometrics and Forensics (IWBF)},
+  year   = {2018}
+}</pre>
+        </div>
+      </article>
+
+      <article class="pub" data-selected="false">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2018-eyiokur2018sketch.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">SIU</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://research.itu.edu.tr/en/publications/derin-%C3%B6%C7%A7renme-modelleri-ile-eskiz-siniflandirma/" target="_blank" rel="noopener">Sketch Classification with Deep Learning Models</a></h3>
+          <p class="pub-authors">Fevziye Irem Eyiokur, <span class="me">Dogucan Yaman</span>, Hazım Kemal Ekenel</p>
+          <p class="pub-venue"><em>Signal Processing and Communications Applications Conference (SIU)</em>, 2018
+            <span class="highlight">In Turkish</span></p>
+          <div class="pub-links">
+            <a href="https://research.itu.edu.tr/en/publications/derin-%C3%B6%C7%A7renme-modelleri-ile-eskiz-siniflandirma/" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <a href="https://github.com/yamand16/Sketch-Recognition" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@inproceedings{eyiokur2018sketch,
+  title  = {Sketch Classification with Deep Learning Models},
+  author = {Fevziye Irem Eyiokur and Dogucan Yaman and Hazım Kemal Ekenel},
+  booktitle = {Signal Processing and Communications Applications Conference (SIU)},
+  year   = {2018}
+}</pre>
+        </div>
+      </article>
+
+      <article class="pub" data-selected="false">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2018-eyiokur2018domain.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">IET Biom.</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/1803.07801" target="_blank" rel="noopener">Domain Adaptation for Ear Recognition Using Deep Convolutional Neural Networks</a></h3>
+          <p class="pub-authors">Fevziye Irem Eyiokur, <span class="me">Dogucan Yaman</span>, Hazım Kemal Ekenel</p>
+          <p class="pub-venue"><em>IET Biometrics, 7(3), 199–206</em>, 2018</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/1803.07801" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <a href="https://github.com/yamand16/multipie_ear_dataset" target="_blank" rel="noopener"><i class="fa-solid fa-database"></i> Dataset</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@article{eyiokur2018domain,
+  title  = {Domain Adaptation for Ear Recognition Using Deep Convolutional Neural Networks},
+  author = {Fevziye Irem Eyiokur and Dogucan Yaman and Hazım Kemal Ekenel},
+  journal = {IET Biometrics},
+  year   = {2018}
+}</pre>
+        </div>
+      </article>
+
+      <article class="pub" data-selected="false">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2018-msc-thesis.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">M.Sc. Thesis</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title">Age and Gender Classification from Ear Images</h3>
+          <p class="pub-authors"><span class="me">Dogucan Yaman</span></p>
+          <p class="pub-venue"><em>M.Sc. Thesis, Graduate School</em>, 2018</p>
+        </div>
+      </article>
+
+      <div class="pub-year">2017</div>
+      <article class="pub" data-selected="false">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2017-emersic2017uerc.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">IJCB</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/1708.06997" target="_blank" rel="noopener">The Unconstrained Ear Recognition Challenge</a></h3>
+          <p class="pub-authors">Žiga Emeršič, Dejan Štepec, …, <span class="me">Dogucan Yaman</span>, et al.</p>
+          <p class="pub-venue"><em>IEEE International Joint Conference on Biometrics (IJCB)</em>, 2017</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/1708.06997" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@inproceedings{emersic2017uerc,
+  title  = {The Unconstrained Ear Recognition Challenge},
+  author = {Žiga Emeršič and Dejan Štepec and Vitomir Štruc and Peter Peer and Anjith George and Adil Ahmad and Elshibani Omar and Terrance E. Boult and Reza Safdari and Yuxiang Zhou and Stefanos Zafeiriou and Dogucan Yaman and Fevziye Irem Eyiokur and Hazım Kemal Ekenel},
+  booktitle = {IEEE International Joint Conference on Biometrics (IJCB)},
+  year   = {2017}
+}</pre>
+        </div>
+      </article>
+
+      <article class="pub" data-selected="false">
+        <div class="pub-media">
+          <img src="assets/img/pubs/2017-yaman2017document.jpg" alt="Teaser figure"
+               onerror="this.onerror=null;this.src='assets/img/pubs/placeholder.svg';">
+          <span class="pub-venue-badge">SIU</span>
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title"><a href="https://research.itu.edu.tr/en/publications/belge-imgeleri-siniflandirma-i%C3%A7in-evri%C5%9Fimsel-sinir-a%C7%A7i-modellerin/" target="_blank" rel="noopener">Comparison of Convolutional Neural Network Models for Document Image Classification</a></h3>
+          <p class="pub-authors"><span class="me">Dogucan Yaman</span>, Fevziye Irem Eyiokur, Hazım Kemal Ekenel</p>
+          <p class="pub-venue"><em>Signal Processing and Communications Applications Conference (SIU)</em>, 2017
+            <span class="highlight">In Turkish</span></p>
+          <div class="pub-links">
+            <a href="https://research.itu.edu.tr/en/publications/belge-imgeleri-siniflandirma-i%C3%A7in-evri%C5%9Fimsel-sinir-a%C7%A7i-modellerin/" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a>
+            <button class="bib-toggle"><i class="fa-solid fa-quote-right"></i> BibTeX</button>
+          </div>
+          <pre class="bibtex">@inproceedings{yaman2017document,
+  title  = {Comparison of Convolutional Neural Network Models for Document Image Classification},
+  author = {Dogucan Yaman and Fevziye Irem Eyiokur and Hazım Kemal Ekenel},
+  booktitle = {Signal Processing and Communications Applications Conference (SIU)},
+  year   = {2017}
+}</pre>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- ================= Experience ================= -->
+    <section id="experience" class="section">
+      <h2 class="section-title">Experience</h2>
+      <!-- EDIT: one <div class="tl-item"> per position, newest first -->
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">2020 – present</div>
+          <div class="tl-body">
+            <div class="tl-title">Researcher</div>
+            <div class="tl-org"><a href="https://isl.iar.kit.edu" target="_blank" rel="noopener">Interactive Systems Labs</a>, Karlsruhe Institute of Technology (KIT)</div>
+            <div class="tl-desc">GAN- and diffusion-based talking face video generation, multimodal learning, image editing and enhancement.</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2024 – present</div>
+          <div class="tl-body">
+            <div class="tl-title">Researcher</div>
+            <div class="tl-org">Carnegie AI, KIT Campus Transfer</div>
+            <div class="tl-desc">Generative video models for a video translation system.</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2016 – 2019</div>
+          <div class="tl-body">
+            <div class="tl-title">Researcher</div>
+            <div class="tl-org">SiMiT Lab, Istanbul Technical University</div>
+            <div class="tl-desc">Ear biometrics for identification and age and gender prediction.</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2017</div>
+          <div class="tl-body">
+            <div class="tl-title">Visiting Researcher</div>
+            <div class="tl-org">LTS5 Lab, École Polytechnique Fédérale de Lausanne (EPFL)</div>
+            <div class="tl-desc">Face reconstruction from DNA and ear biometrics.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Education ================= -->
+    <section id="education" class="section">
+      <h2 class="section-title">Education</h2>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">2020 – 2026</div>
+          <div class="tl-body">
+            <div class="tl-title">Ph.D. in Computer Science</div>
+            <div class="tl-org">Karlsruhe Institute of Technology (KIT), Germany</div>
+            <div class="tl-desc">Thesis: <em>Audio-driven Talking Face Video Generation</em></div>
+            <div class="tl-desc">Thesis defended in February 2026; final submission and degree formalities expected to be completed by February 2027.</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2016 – 2018</div>
+          <div class="tl-body">
+            <div class="tl-title">M.Sc. in Computer Engineering</div>
+            <div class="tl-org">Istanbul Technical University, Turkey</div>
+            <div class="tl-desc">Thesis: <em>Age and Gender Classification from Ear Images</em></div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2012 – 2016</div>
+          <div class="tl-body">
+            <div class="tl-title">B.Sc. in Computer Engineering</div>
+            <div class="tl-org">Istanbul University, Turkey</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Academic service ================= -->
+    <section id="service" class="section">
+      <h2 class="section-title">Academic Service</h2>
+      <ul class="plain-list">
+        <li><strong>Reviewer:</strong> CVPR, ICCV, ECCV, NeurIPS, SIGGRAPH, WACV, IEEE Transactions on Image Processing</li>
+        <li><strong>Teaching:</strong> Teaching assistant for the Neural Networks course and seminars at KIT</li>
+        <li><strong>Supervision:</strong> 5 Master's theses</li>
+      </ul>
+    </section>
+
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>&copy; <span id="year"></span> Dogucan Yaman</span>
+      <span class="footer-sep">·</span>
+      <span>Last updated: Dec 2026</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
